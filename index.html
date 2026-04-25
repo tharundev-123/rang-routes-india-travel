@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rang Routes | Indian Travel Experiences</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" data-header>
+    <a class="brand" href="#home" aria-label="Rang Routes home">
+      <span class="brand-mark">R</span>
+      <span>Rang Routes</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="#destinations">Destinations</a>
+      <a href="#experiences">Experiences</a>
+      <a href="#planner">Planner</a>
+      <a href="#journal">Journal</a>
+    </nav>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" data-menu-toggle>
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="home" aria-label="Travel through India">
+      <div class="hero-media" aria-hidden="true">
+        <img class="hero-img img-one" src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1200&q=85" alt="">
+        <img class="hero-img img-two" src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=900&q=85" alt="">
+        <img class="hero-img img-three" src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=900&q=85" alt="">
+      </div>
+      <div class="hero-content reveal">
+        <p class="eyebrow">Curated journeys across India</p>
+        <h1>See India in color, rhythm, flavor, and light.</h1>
+        <p class="hero-copy">From Himalayan mornings to spice-scented coasts, Rang Routes builds soulful escapes through India's most cinematic landscapes.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#destinations">Explore routes</a>
+          <a class="btn ghost" href="#planner">Build a trip</a>
+        </div>
+      </div>
+      <div class="hero-stats reveal" aria-label="Travel statistics">
+        <div>
+          <strong>28</strong>
+          <span>states woven into one story</span>
+        </div>
+        <div>
+          <strong>4.9</strong>
+          <span>traveler rating</span>
+        </div>
+        <div>
+          <strong>120+</strong>
+          <span>handpicked stays and guides</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="intro-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Where every mood has a map</p>
+        <h2>Choose your India.</h2>
+      </div>
+      <div class="mood-strip reveal" aria-label="Travel moods">
+        <button class="mood active" type="button" data-filter="all">All India</button>
+        <button class="mood" type="button" data-filter="heritage">Heritage</button>
+        <button class="mood" type="button" data-filter="nature">Nature</button>
+        <button class="mood" type="button" data-filter="coast">Coast</button>
+        <button class="mood" type="button" data-filter="mountains">Mountains</button>
+      </div>
+    </section>
+
+    <section class="destinations" id="destinations" aria-labelledby="destinations-title">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Signature escapes</p>
+        <h2 id="destinations-title">Destinations that feel alive.</h2>
+      </div>
+      <div class="destination-grid">
+        <article class="destination-card reveal" data-category="heritage" data-title="Jaipur, Rajasthan" data-detail="Amber Fort at sunrise, block-print ateliers, rooftop thalis, and a private dusk walk through the walled Pink City.">
+          <img src="https://images.unsplash.com/photo-1603262110263-fb0112e7cc33?auto=format&fit=crop&w=900&q=85" alt="Hawa Mahal in Jaipur">
+          <div class="card-content">
+            <span>Heritage</span>
+            <h3>Jaipur</h3>
+            <p>Palaces, bazaars, sandstone evenings.</p>
+          </div>
+        </article>
+        <article class="destination-card reveal" data-category="nature" data-title="Kerala Backwaters" data-detail="Slow houseboats, coconut groves, Ayurvedic rituals, toddy-shop lunches, and emerald canals near Alleppey.">
+          <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=900&q=85" alt="Kerala backwaters with palm trees">
+          <div class="card-content">
+            <span>Nature</span>
+            <h3>Kerala</h3>
+            <p>Backwaters, monsoon green, calm water.</p>
+          </div>
+        </article>
+        <article class="destination-card reveal" data-category="mountains" data-title="Ladakh" data-detail="High-altitude monasteries, sapphire lakes, starlit camps, and roads that rise through sculpted desert mountains.">
+          <img src="https://images.unsplash.com/photo-1581793745862-99fde7fa73d2?auto=format&fit=crop&w=900&q=85" alt="Mountain landscape in Ladakh">
+          <div class="card-content">
+            <span>Mountains</span>
+            <h3>Ladakh</h3>
+            <p>Thin air, bright lakes, quiet monasteries.</p>
+          </div>
+        </article>
+        <article class="destination-card reveal" data-category="coast" data-title="Goa" data-detail="Portuguese lanes, golden beaches, spice farms, vinyl cafes, and hidden coves beyond the usual shoreline.">
+          <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=900&q=85" alt="Goa beach">
+          <div class="card-content">
+            <span>Coast</span>
+            <h3>Goa</h3>
+            <p>Sun-washed beaches and old-world charm.</p>
+          </div>
+        </article>
+        <article class="destination-card reveal" data-category="heritage" data-title="Varanasi, Uttar Pradesh" data-detail="Dawn boat rides, classical music courtyards, temple bells, silk weaving lanes, and the glowing evening aarti.">
+          <img src="https://images.unsplash.com/photo-1561361513-2d000a50f0dc?auto=format&fit=crop&w=900&q=85" alt="Ghats of Varanasi">
+          <div class="card-content">
+            <span>Heritage</span>
+            <h3>Varanasi</h3>
+            <p>River rituals, lamps, and ancient lanes.</p>
+          </div>
+        </article>
+        <article class="destination-card reveal" data-category="mountains" data-title="Sikkim" data-detail="Rhododendron trails, Buddhist monasteries, mountain tea, and views that open toward Kanchenjunga.">
+          <img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=900&q=85" alt="Himalayan mountains in Sikkim">
+          <div class="card-content">
+            <span>Mountains</span>
+            <h3>Sikkim</h3>
+            <p>Alpine air, prayer flags, cloud forests.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="experience-band" id="experiences">
+      <div class="experience-copy reveal">
+        <p class="eyebrow">Immersive by design</p>
+        <h2>Not just places. Full-sense travel.</h2>
+        <p>Travel with local storytellers, cooks, naturalists, textile artists, boatmen, and mountain drivers who know the hidden hour when each place becomes magic.</p>
+      </div>
+      <div class="experience-list reveal">
+        <div class="experience-item">
+          <span>01</span>
+          <h3>Festival Trails</h3>
+          <p>Holi in Mathura, Pushkar fair, Durga Puja studios, and desert music under open skies.</p>
+        </div>
+        <div class="experience-item">
+          <span>02</span>
+          <h3>Food Walks</h3>
+          <p>From Old Delhi kebabs to Chettinad feasts, every route has a plate worth remembering.</p>
+        </div>
+        <div class="experience-item">
+          <span>03</span>
+          <h3>Wild India</h3>
+          <p>Track tigers in central forests, watch hornbills in the northeast, and sleep near salt deserts.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="planner" id="planner" aria-labelledby="planner-title">
+      <div class="planner-panel reveal">
+        <div>
+          <p class="eyebrow">Trip designer</p>
+          <h2 id="planner-title">Shape your route.</h2>
+          <p>Pick a travel style and duration to preview a suggested Indian journey.</p>
+        </div>
+        <form class="planner-form" data-planner>
+          <label>
+            Travel style
+            <select name="style">
+              <option value="heritage">Palaces & Old Cities</option>
+              <option value="nature">Nature & Slow Living</option>
+              <option value="coast">Coastal Culture</option>
+              <option value="mountains">Mountain Silence</option>
+            </select>
+          </label>
+          <label>
+            Days
+            <input type="range" name="days" min="4" max="14" value="8">
+            <output data-days-output>8 days</output>
+          </label>
+        </form>
+      </div>
+      <div class="route-card reveal" data-route-card>
+        <span class="route-tag">Recommended route</span>
+        <h3>Jaipur - Jodhpur - Udaipur</h3>
+        <p>Royal architecture, blue lanes, lake palaces, textile markets, and sunset dinners above old city rooftops.</p>
+        <div class="route-meta">
+          <span>8 days</span>
+          <span>Moderate pace</span>
+          <span>Best: Oct-Mar</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="journal" id="journal">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Field notes</p>
+        <h2>Moments worth chasing.</h2>
+      </div>
+      <div class="journal-grid reveal">
+        <article>
+          <img src="https://images.unsplash.com/photo-1598091383021-15ddea10925d?auto=format&fit=crop&w=700&q=85" alt="Indian market with colorful textiles">
+          <h3>Find the color before breakfast.</h3>
+          <p>Markets are most generous when shutters lift, tea is poured, and the day is still deciding its tempo.</p>
+        </article>
+        <article>
+          <img src="https://images.unsplash.com/photo-1593693411515-c20261bcad6e?auto=format&fit=crop&w=700&q=85" alt="Indian architectural detail">
+          <h3>Let architecture set the pace.</h3>
+          <p>India rewards travelers who slow down enough to notice carved doors, courtyards, and cool stone.</p>
+        </article>
+        <article>
+          <img src="https://images.unsplash.com/photo-1532664189809-02133fee698d?auto=format&fit=crop&w=700&q=85" alt="Mountain road in India">
+          <h3>Climb toward quieter weather.</h3>
+          <p>The mountains trade noise for prayer flags, wood smoke, and horizons that change by the minute.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a class="brand" href="#home">
+        <span class="brand-mark">R</span>
+        <span>Rang Routes</span>
+      </a>
+      <p>Curated India journeys for design-minded travelers.</p>
+    </div>
+    <a class="btn primary" href="mailto:hello@rangroutes.example">Plan with us</a>
+  </footer>
+
+  <dialog class="destination-modal" data-modal>
+    <button class="modal-close" type="button" aria-label="Close destination preview" data-modal-close>&times;</button>
+    <p class="eyebrow" data-modal-kicker>Destination preview</p>
+    <h2 data-modal-title></h2>
+    <p data-modal-detail></p>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
